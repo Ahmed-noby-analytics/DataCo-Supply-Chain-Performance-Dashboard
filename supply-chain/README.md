@@ -1,6 +1,6 @@
 # DataCo Supply Chain Performance Dashboard
 
-An interactive Power BI dashboard built with Power Query and DAX to analyze sales, delivery performance, and profitability for DataCo Global, using the DataCo Smart Supply Chain dataset.
+An interactive Power BI dashboard built with Power Query and DAX to analyze sales, delivery performance, and profitability for. DataCo Global, using the DataCo Smart Supply Chain dataset.
 
 The project goes beyond describing the numbers. It diagnoses why deliveries are late and where orders lose money, and it compares 2016 with 2017 to see what changed.
 
